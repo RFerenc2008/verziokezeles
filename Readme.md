@@ -16,3 +16,4 @@
     >git config user.eamil "ferencracz008@gmail.com"
 - az új verzió megszületése:
     > git commit -m "first commit"
+- távoli repo létrehozása(GitHub)
